@@ -1,0 +1,63 @@
+.background-box{
+    background-color: black;
+    background-image: url('picture/background_pic.jpg');
+    background-position: top right;
+  background-repeat: no-repeat;
+  background-size: 60% 100%; /* размер картинки */
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.title{
+    font-family: 'Inter', sans-serif; /* Шрифт */
+    font-size: 40px;                  /* Размер текста */
+    font-weight: 500;                 /* Толщина текста */
+    color: white;                   /* Цвет текста */
+    line-height: 1.5;                 /* Межстрочный интервал */
+    text-align: justify;              /* Выравнивание текста */
+    letter-spacing: 1px; 
+    font-style: bold;
+    width: 50%;
+    margin: 10% 0 1% 10%;
+}
+.text{
+    font-family: 'Inter', sans-serif; /* Шрифт */
+    font-size: 20px;                  /* Размер текста */
+    font-weight: 500;                 /* Толщина текста */
+    color: white;                   /* Цвет текста */
+    line-height: 1.5;                 /* Межстрочный интервал */
+    text-align: left;              /* Выравнивание текста */
+    letter-spacing: 1px; 
+    width: 50%;
+    margin: 1% 0 0 10%;
+
+}
+.menu ul{
+    margin-left: 4%;
+    display: block;
+
+}
+.menu li{
+    display: inline-block;
+}
+.menu-link{
+    padding: 20px;
+    font-size: 20px;
+    color: grey;
+
+    font-family: 'Inter', sans-serif;
+    text-decoration: none;
+}
+.copyright{
+    position: absolute;
+    bottom: 1%;
+    left: 8%;
+
+    font-size: 15px;
+    color: grey;
+
+    font-family: 'Inter', sans-serif;
+    font-weight: lighter;
+}
